@@ -514,6 +514,28 @@ img { max-width: 100%; display: block; }
 .callout--success .callout__icon, .callout--success strong { color: var(--success); }
 
 /* ==========================================================================
+   Diagram (embedded SVG/HTML visuals)
+   ========================================================================== */
+
+.diagram-wrap {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+.diagram-wrap svg { width: 100%; max-width: 820px; height: auto; }
+
+.diagram-caption {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  text-align: center;
+  margin: 8px 0 0;
+}
+
+/* ==========================================================================
    Subheading (in-section grouping label, above a block)
    ========================================================================== */
 
