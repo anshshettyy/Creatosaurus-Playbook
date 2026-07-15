@@ -54,7 +54,7 @@
         {
           type: 'callout',
           items: [
-            { type: 'info', title: 'Purpose', text: 'Creatosaurus touches every account Schbang runs — reporting, competitor tracking, audience intel, publishing. This manual turns the knowledge currently sitting in a few people\u2019s heads into something anyone can search in under 10 seconds, any time of day.' }
+            { type: 'info', title: 'Purpose', text: 'Creatosaurus connects with every account Schbang runs — reporting, competitor tracking, audience intel, publishing. This manual turns the knowledge currently sitting in a few people\u2019s heads into something anyone can search in under 10 seconds, any time of day.' }
           ]
         },
         { type: 'heading', text: 'Who should use this' },
@@ -104,7 +104,7 @@
       intro: `Before you touch a live client account, get these four things done. This isn't the full manual \u2014 it's what makes the rest of it make sense.`,
       blocks: [
         { type: 'checklist', label: 'Day one checklist', items: [
-          `Get your Creatosaurus login from Ops and confirm you can see at least one live client account.`,
+          `Get your Creatosaurus login from Ops and confirm you are added to the appropriate client workspace and can see at least one live client account.`,
           `Read \u201cWhy Creatosaurus\u201d and \u201cPartner Access\u201d \u2014 together they answer most of what a client asks on a first call.`,
           `Shadow one live client onboarding call before you run one solo.`,
           `Know Schbang\u2019s Business ID by heart \u2014 you\u2019ll be asked for it on nearly every connection call.`
@@ -122,6 +122,12 @@
         {
           type: 'callout',
           items: [
+            { type: 'info', title: 'Positioning', text: `Creatosaurus is Schbang\u2019s integrated social analytics layer \u2014 reporting, competitor tracking, audience intelligence and publishing, sitting on top of Meta\u2019s own data. It also covers Inbox, MCP, and API access \u2014 not just the reporting layer most people think of first.` }
+          ]
+        },
+        {
+          type: 'callout',
+          items: [
             { type: 'warning', title: 'This isn\u2019t optional tooling', text: `Creatosaurus is required internally at Schbang \u2014 it feeds NSM tracking and CSAT monitoring across every account, and gives leadership one comparable view of brand health instead of each team\u2019s own spreadsheet. An account that isn\u2019t connected is invisible to that view.` }
           ]
         },
@@ -129,12 +135,12 @@
         {
           type: 'accordion', label: 'Talking points',
           items: [
-            { q: 'Why do we need this when Meta Insights already exists?', a: `Meta Insights is native but siloed to one account at a time, tracks no competitors, and Meta itself caps how far back you can pull data. Creatosaurus sits on the same Meta API \u2014 same source data \u2014 and adds competitor tracking, longer history, audience intelligence, and a reporting layer that outputs client-ready PDF/Excel/PPT without anyone screenshotting a dashboard.` },
+            { q: 'Why do we need this when Meta Insights already exists?', a: `Meta Insights is native but siloed to one account at a time, tracks no competitors, and Meta itself limits the metrics and insights available. Creatosaurus sits on the same Meta API \u2014 same source data \u2014 and adds a full set of tracking metrics, competitor tracking, longer history, audience intelligence, Inbox, API and MCP access, plus a consistent reporting layer that outputs client-ready PDF/Excel/PPT without anyone screenshotting a dashboard. Just as important: secure, scalable account access. Instead of giving individual Schbang team members admin-level access, clients share their Business Portfolio ID as a partner at a partial access level \u2014 so Schbang\u2019s team can work on the account without ever holding the username/password or admin permissions.` },
             { q: 'Why should we spend time connecting this?', a: `The connection itself is a one-time, client-side task that takes about 15 minutes (see the Client Onboarding SOP). Every month after that, it removes the hours a team would otherwise spend pulling screenshots and rebuilding charts by hand.` },
-            { q: 'Why can\u2019t we continue with manual reports?', a: `Manual reports don\u2019t scale past a handful of accounts, drift in format from person to person, and leave no audit trail if a client challenges a number weeks later. A Creatosaurus report pulls from the same dataset every time \u2014 last month\u2019s numbers don\u2019t quietly change.` },
-            { q: 'Why is this mandatory for Schbang?', a: `Because NSM and CSAT tracking run centrally across every account, not account-by-account. An account that isn\u2019t on Creatosaurus can\u2019t be scored or benchmarked the same way in a leadership review as one that is.` },
+            { q: 'Why can\u2019t we continue with manual reports?', a: `Manual reports don\u2019t scale past a handful of accounts, drift in format from person to person and client to client, Meta doesn\u2019t show the full set of metrics, and they leave no audit trail if a client challenges a number weeks later. A Creatosaurus report pulls from the same dataset every time \u2014 last month\u2019s numbers don\u2019t quietly change.` },
+            { q: 'Why is this mandatory for Schbang?', a: `Because NSM and CSAT tracking run centrally across every account, not account-by-account. An account that isn\u2019t on Creatosaurus can\u2019t be scored or benchmarked the same way in a leadership review as one that is. Account access also becomes standardized, following industry-standard partner access guidelines \u2014 which keeps Schbang\u2019s team updated with data and analytics across both clients and the internal team.` },
             { q: 'How does this help NSM?', a: `NSM needs a consistent, comparable metric set across accounts. Creatosaurus standardizes that data collection so NSM tracking isn\u2019t dependent on whichever format one account team happens to use.` },
-            { q: 'How does this help CSAT?', a: `It gives account teams a fast, credible way to show a client progress \u2014 and to catch a performance dip before the client notices it first. Both move CSAT.` },
+            { q: 'How does this help CSAT?', a: `It gives everyone on the account team a fast, credible way to show a client progress \u2014 and to catch a performance dip before the client notices it first. Both move CSAT.` },
             { q: 'How does this improve brand health tracking?', a: `Competitor data and audience intelligence sit right next to the client\u2019s own numbers, so \u201cbrand health\u201d isn\u2019t just \u201cdid our followers go up\u201d \u2014 it\u2019s \u201cdid we grow relative to the category, and is our audience actually engaging.\u201d` },
             { q: 'How much time does this save every month?', a: `Meaningfully less manual report-building time per account. <em>TODO: Ops to confirm a specific hours-saved figure before quoting an exact number to a client \u2014 keep this qualitative until then.</em>` },
             { q: 'What happens if a client never connects Creatosaurus?', a: `The account runs on manual reporting only \u2014 no competitor data, no centralized NSM/CSAT visibility, and every report takes longer to build and is harder to defend if a client questions a number.` }
@@ -144,9 +150,9 @@
         {
           type: 'cards',
           items: [
-            { icon: 'layers',    title: 'Reporting',           text: 'Automated Overview (account-level), Content (post-level) and Account (demographics) reports \u2014 no manual screenshotting.' },
+            { icon: 'layers',    title: 'Reporting',           text: 'Automated Account (profile-level), Content (post-level) and Audience (demographics) reports \u2014 no manual screenshotting.' },
             { icon: 'scale',     title: 'Competitor Analysis', text: 'Followers, posting cadence, content mix and engagement across competitor accounts, refreshed on the same schedule as your own report.' },
-            { icon: 'compass',   title: 'Historical Data',     text: 'Pull performance trends back up to 2 years \u2014 well beyond what most native platform dashboards retain.' },
+            { icon: 'compass',   title: 'Historical Data',     text: 'Pull performance trends back up to 2+ years \u2014 well beyond what most native platform dashboards retain. More than 2 years can be provided on custom request.' },
             { icon: 'rocket',    title: 'Growth Analysis',     text: 'Follower growth, gained vs lost followers, and day-wise trend lines for views, reach, interactions and engagement.' },
             { icon: 'shield',    title: 'Audience Insights',   text: 'Age, gender, geography and activity-time breakdowns for both your total follower base and your engaged audience specifically.' },
             { icon: 'handshake', title: 'Exports',             text: 'Every report is available as PDF, Excel, or PPT \u2014 hand the client the format they\u2019ll actually open.' }
@@ -155,7 +161,7 @@
         {
           type: 'stats',
           items: [
-            { value: '2 yrs', label: 'of historical data available' },
+            { value: '2+ yrs', label: 'of historical data available' },
             { value: '30,000+', label: 'users across the platform (vendor-reported)' },
             { value: '70', label: 'countries using Creatosaurus' },
             { value: '4.7/5', label: 'rated on Product Hunt & G2' }
@@ -166,18 +172,17 @@
           data: {
             headers: ['Tab', 'Data type', 'Provided by', 'Best for'],
             rows: [
-              ['Overview', 'Account/profile level (reporting period)', 'Official Meta', 'Tracking overall account performance within a specific date range'],
+              ['Account', 'Account/profile level (reporting period)', 'Official Meta', 'Tracking overall account performance within a specific date range'],
               ['Content', 'Content/post level (lifetime)', 'Official Meta', 'Benchmarking individual posts against each other'],
-              ['Account', 'Demographics', 'Official Meta', 'Understanding who the audience actually is'],
-              ['Competitor', 'Regular competitor data (lifetime)', 'Official Meta', 'Cross-checking against Meta Business Suite\u2019s own competitor view'],
-              ['Competitor Pro', 'Content-level competitor data (lifetime, organic only)', 'Creatosaurus proprietary', 'Deeper organic-only competitor benchmarking Meta doesn\u2019t offer natively']
+              ['Audience', 'Demographics', 'Official Meta', 'Understanding who the audience actually is'],
+              ['Competitor', 'Regular competitor data (lifetime)', 'Official Meta', 'Cross-checking against Meta Business Suite\u2019s own competitor view']
             ]
           }
         },
         {
           type: 'callout',
           items: [
-            { type: 'success', title: 'The one-line version for a client', text: `\u201cThis gives you the same Meta data you already trust, plus competitor tracking and up to two years of history \u2014 delivered in one report instead of four separate screenshots.\u201d` }
+            { type: 'success', title: 'The one-line version for a client', text: `\u201cThis gives you the same Meta data you already trust, plus a full set of additional metrics that Meta doesn\u2019t offer, plus competitor tracking and 2+ years of history \u2014 delivered in one consistent report instead of four separate screenshots.\u201d` }
           ]
         }
       ]
@@ -297,7 +302,7 @@
             { title: 'Share Schbang\u2019s Business ID', text: 'Send it directly to the POC \u2014 this is the only identifier they need from Schbang.' },
             { title: 'Client grants Partner Access to 4 asset types', text: 'Facebook Pages, Ad account, Apps, and Instagram account \u2014 all as Partial Access, per the Partner Access section.' },
             { title: 'Verify the assets landed correctly', text: 'Under Business Settings \u2192 Partners \u2192 Schbang, confirm the Page and Instagram account both show under "Assets that you assigned."' },
-            { title: 'Pull a first Overview report', text: 'Confirm data is actually flowing before telling the client the connection is complete \u2014 an accepted invite doesn\u2019t always mean data is syncing yet.' },
+            { title: 'Pull a first Account report', text: 'Confirm data is actually flowing before telling the client the connection is complete \u2014 an accepted invite doesn\u2019t always mean data is syncing yet.' },
             { title: 'Walk the client through their first report', text: 'A short call here prevents most first-month "why don\u2019t these numbers match Meta" tickets \u2014 see Data Discrepancies for the script.' }
           ]
         },
@@ -343,7 +348,7 @@
             { q: '"We\u2019ll do it later."', a: `<strong>Why said:</strong> No immediate deadline pressure. <strong>Why incorrect:</strong> "Later" accounts are the ones missing from NSM/CSAT reviews when leadership asks for account-level data. <strong>Response:</strong> Tie it to the next reporting cycle deadline, not an open-ended "later." <strong>Action:</strong> Set a specific date with the Account Manager. <strong>Escalate?</strong> If it slips past two reporting cycles, yes \u2014 Account Manager.` },
             { q: '"The client won\u2019t agree."', a: `<strong>Why said:</strong> Assumption, often untested. <strong>Why incorrect:</strong> Most objections dissolve once the client actually sees the security documentation \u2014 see Partner Access. <strong>Response:</strong> Ask before assuming; use the scripted client answers verbatim. <strong>Action:</strong> Send the Partner Access security summary directly to the client POC. <strong>Escalate?</strong> Only after an explicit decline post-documentation.` },
             { q: '"This isn\u2019t important."', a: `<strong>Why said:</strong> Genuinely unaware Creatosaurus feeds NSM/CSAT. <strong>Why incorrect:</strong> See "Why Creatosaurus" \u2014 it\u2019s a Schbang-wide tracking requirement, not a nice-to-have per account. <strong>Response:</strong> Share the "Why Creatosaurus" section directly. <strong>Action:</strong> None beyond that \u2014 self-serve. <strong>Escalate?</strong> No.` },
-            { q: '"The client already gets reports."', a: `<strong>Why said:</strong> Conflates "a report exists" with "the account is tracked centrally." <strong>Why incorrect:</strong> Manual reports aren\u2019t visible to NSM/CSAT and carry no competitor data. <strong>Response:</strong> "This isn\u2019t a replacement report \u2014 it\u2019s what makes this account visible company-wide." <strong>Action:</strong> None. <strong>Escalate?</strong> No.` },
+            { q: '"The client already gets reports."', a: `<strong>Why said:</strong> Conflates "a report exists" with "the account is tracked centrally." <strong>Why incorrect:</strong> Manual reports aren\u2019t visible to NSM/CSAT and carry no competitor data. Reporting is one thing; standardized NSM/CSAT tracking is a different thing entirely. There\u2019s also a day-to-day angle: if the internal Schbang account team doesn\u2019t have regular access to analytics, how do you close the feedback loop or course-correct based on data between report cycles? Creatosaurus makes analytics accessible to every account team member at Schbang\u2019s end, not just whoever builds the report. <strong>Response:</strong> "This isn\u2019t a replacement report \u2014 it\u2019s what makes this account visible company-wide, and it\u2019s what lets our own team stay on top of your numbers day-to-day, not just on report day." <strong>Action:</strong> None. <strong>Escalate?</strong> No.` },
             { q: '"We\u2019ve managed without this."', a: `<strong>Why said:</strong> Reports have historically gone out on time. <strong>Why incorrect:</strong> "Managed" isn\u2019t the same as "benchmarked" \u2014 without Creatosaurus there\u2019s no audit trail or competitor context. <strong>Response:</strong> Reframe as a visibility gap, not a performance failure. <strong>Action:</strong> None. <strong>Escalate?</strong> No.` },
             { q: '"I don\u2019t know how to answer security questions."', a: `<strong>Why said:</strong> Security/legal questions feel outside an executive\u2019s comfort zone. <strong>Why incorrect:</strong> The full scripted answer set is in Partner Access \u2014 it doesn\u2019t require improvising. <strong>Response:</strong> "Let me pull that up" is fine mid-call. <strong>Action:</strong> Bookmark the Partner Access section. <strong>Escalate?</strong> Only for questions the accordion genuinely doesn\u2019t cover.` },
             { q: '"The client asked something technical."', a: `<strong>Why said:</strong> Metric definitions or Meta-specific behavior can go deep fast. <strong>Why incorrect:</strong> Data Discrepancies and the FAQ cover the vast majority of these. <strong>Response:</strong> "Let me confirm and follow up today" beats a guessed answer every time. <strong>Action:</strong> Check FAQs/Data Discrepancies before replying. <strong>Escalate?</strong> If not covered there, yes \u2014 Account Manager, same day.` },
@@ -357,10 +362,10 @@
           items: [
             { q: '"We\u2019ll need management approval."', a: `<strong>Short:</strong> Completely reasonable \u2014 send the Partner Access documentation for that approval process. <strong>Detailed:</strong> This is a normal internal process for any client; the fastest path through it is giving their management the actual security assurance points rather than a verbal summary.` },
             { q: '"Our IT team won\u2019t allow it."', a: `<strong>Short:</strong> Offer a short call with IT \u2014 this is Meta\u2019s own recommended agency access model, not a third-party integration. <strong>Detailed:</strong> Most IT objections resolve once they see it\u2019s a native Business Manager permission tier with OAuth-only connection, not a broad-scope plugin.` },
-            { q: '"We don\u2019t share access."', a: `<strong>Short:</strong> You\u2019re not sharing access to your account \u2014 you\u2019re granting scoped, revocable permissions you control. <strong>Detailed:</strong> Nothing here transfers ownership; the client\u2019s Business Manager remains the sole owner of every asset at all times.` },
+            { q: '"We don\u2019t share access."', a: `<strong>Short:</strong> You\u2019re not sharing access to your account \u2014 you\u2019re granting scoped, revocable permissions you control. <strong>Detailed:</strong> Nothing here transfers ownership; the client\u2019s Business Manager remains the sole owner of every asset at all times. Also worth asking back: without some form of access, how would the Schbang team actually do your reporting? Having access to your data and analytics is what lets us continuously improve and move the account forward \u2014 it brings clarity and transparency to everyone working on it, on both sides.` },
             { q: '"Our legal team needs to review."', a: `<strong>Short:</strong> Send Creatosaurus\u2019s security documentation directly to legal. <strong>Detailed:</strong> This is a fair, low-friction ask \u2014 don\u2019t push back, just make sure legal gets the actual documentation, not a paraphrase.` },
             { q: '"We already have another agency."', a: `<strong>Short:</strong> No conflict \u2014 multiple partners can hold independent access to the same Business Manager. <strong>Detailed:</strong> Adding Schbang doesn\u2019t remove or interfere with any existing partner\u2019s permissions; each grant is scoped separately.` },
-            { q: '"We already have reports."', a: `<strong>Short:</strong> This isn\u2019t a replacement for those reports \u2014 it adds competitor data and centralized tracking they don\u2019t include. <strong>Detailed:</strong> Position it as additive, not redundant \u2014 see "Why Creatosaurus" for the specific gaps it closes.` },
+            { q: '"We already have reports."', a: `<strong>Short:</strong> This isn\u2019t a replacement for those reports \u2014 it adds competitor data and centralized tracking they don\u2019t include. <strong>Detailed:</strong> Position it as additive, not redundant \u2014 see "Why Creatosaurus" for the specific gaps it closes. It also gives you a fuller set of metrics than what you\u2019re currently getting, with clear, standardized metric definitions across every report \u2014 not something that varies by whoever built it.` },
             { q: '"Can this delete my assets?"', a: `<strong>Short:</strong> No \u2014 Partial Access can\u2019t delete a Page or remove the Business Manager. <strong>Detailed:</strong> Those actions require Full Control or Admin ownership, which Schbang never requests.` },
             { q: '"Can you post content?"', a: `<strong>Short:</strong> Yes, that\u2019s part of the agreed scope \u2014 and it\u2019s auditable and revocable by you at any time. <strong>Detailed:</strong> Posting permission is a specific, visible line item in what\u2019s granted, not a side effect of a broader access level.` },
             { q: '"Can you access my passwords?"', a: `<strong>Short:</strong> No \u2014 we connect via OAuth and never see or store your password. <strong>Detailed:</strong> Meta issues us a scoped, encrypted token, which you can revoke yourself at any time without needing our involvement.` },
@@ -380,24 +385,80 @@
         {
           type: 'callout',
           items: [
-            { type: 'info', title: 'The rule to internalize', text: `Every Creatosaurus tab answers a slightly different question. Overview asks "how did the account perform in this exact date range." Content asks "how has this specific post performed since it went live." Neither is more correct \u2014 they\u2019re not measuring the same thing.` }
+            { type: 'info', title: 'The rule to internalize', text: `Every Creatosaurus tab answers a slightly different question. Account asks "how did the account perform in this exact date range." Content asks "how has this specific post performed since it went live." Neither is more correct \u2014 they\u2019re not measuring the same thing.` }
           ]
         },
-        { type: 'heading', text: 'The 5 tabs, compared' },
+        { type: 'heading', text: 'The 4 tabs, compared' },
         {
-          type: 'table', label: 'Overview vs Content vs Account vs Competitor vs Competitor Pro',
+          type: 'table', label: 'Account vs Content vs Audience vs Competitor',
           data: {
             headers: ['Tab', 'Data type', 'Time range', 'What\u2019s included'],
             rows: [
-              ['Overview', 'Account/profile level', 'Reporting period only (your selected dates)', 'All engagement on all content posted in range, plus historical post activity, ads, boosted and other profile activity \u2014 the biggest number of the three'],
-              ['Content', 'Content/post level', 'Lifetime (from publish date forward)', 'Organic + boosted engagement on content posted in range, tracked for its full life \u2014 medium-sized, can look smaller than Overview'],
-              ['Account', 'Demographics', 'Lifetime', 'Audience composition only \u2014 not a performance number, so not directly comparable to the other tabs'],
-              ['Competitor', 'Regular competitor data', 'Lifetime', 'Official Meta-provided competitor view, organic + boosted, feed/reels/collab/story'],
-              ['Competitor Pro', 'Content-level, Creatosaurus proprietary', 'Lifetime', 'Organic-only, feed & reels only \u2014 the smallest of the three by design']
+              ['Account', 'Account/profile level', 'Reporting period only (your selected dates)', 'All engagement on all content posted in range, plus historical post activity, ads, boosted and other profile activity \u2014 the biggest number of the three'],
+              ['Content', 'Content/post level', 'Lifetime (from publish date forward)', 'Organic + boosted engagement on content posted in range, tracked for its full life \u2014 medium-sized, can look smaller than Account'],
+              ['Audience', 'Demographics', 'Lifetime', 'Audience composition only \u2014 not a performance number, so not directly comparable to the other tabs'],
+              ['Competitor', 'Regular competitor data', 'Lifetime', 'Official Meta-provided competitor view, organic + boosted, feed/reels/collab/story']
             ]
           }
         },
         { type: 'heading', text: 'Lifetime vs Reporting Period, in one paragraph' },
+        {
+          type: 'diagram',
+          label: 'What each tab actually includes',
+          caption: 'Each tab is a smaller slice of the same underlying activity \u2014 Account is the widest scope, Competitor the narrowest.',
+          html: `<svg viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg">
+            <g style="color:var(--accent)">
+              <circle cx="150" cy="160" r="130" fill="currentColor" fill-opacity="0.10"/>
+              <circle cx="150" cy="160" r="98"  fill="currentColor" fill-opacity="0.18"/>
+              <circle cx="150" cy="160" r="66"  fill="currentColor" fill-opacity="0.28"/>
+              <circle cx="150" cy="160" r="32"  fill="currentColor" fill-opacity="0.45"/>
+            </g>
+            <text x="150" y="42" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">Profile + Ads + boosted +</text>
+            <text x="150" y="55" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">historical posts + more</text>
+            <text x="150" y="97" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">Organic + Boosted</text>
+            <text x="150" y="132" text-anchor="middle" font-size="10.5" fill="var(--text-primary)">Content Posted</text>
+            <text x="150" y="157" text-anchor="middle" font-size="9.5" fill="var(--text-primary)">Feed / Reel / Collab</text>
+            <text x="150" y="169" text-anchor="middle" font-size="9.5" fill="var(--text-primary)">Story / Live</text>
+            <text x="150" y="300" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text-primary)">Account tab</text>
+            <text x="150" y="320" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">Profile/Account level</text>
+            <text x="150" y="335" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">(Reporting Period) data</text>
+
+            <g style="color:var(--accent)">
+              <circle cx="450" cy="160" r="98" fill="currentColor" fill-opacity="0.18"/>
+              <circle cx="450" cy="160" r="66" fill="currentColor" fill-opacity="0.28"/>
+              <circle cx="450" cy="160" r="32" fill="currentColor" fill-opacity="0.45"/>
+            </g>
+            <text x="450" y="70" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">Organic + Boosted</text>
+            <text x="450" y="105" text-anchor="middle" font-size="10.5" fill="var(--text-primary)">Content Posted</text>
+            <text x="450" y="157" text-anchor="middle" font-size="9.5" fill="var(--text-primary)">Feed / Reel</text>
+            <text x="450" y="169" text-anchor="middle" font-size="9.5" fill="var(--text-primary)">Collab / Story</text>
+            <text x="450" y="300" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text-primary)">Content tab</text>
+            <text x="450" y="320" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">Post-level</text>
+            <text x="450" y="335" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">(Lifetime) data</text>
+
+            <g style="color:var(--accent)">
+              <circle cx="750" cy="160" r="66" fill="currentColor" fill-opacity="0.22"/>
+              <circle cx="750" cy="160" r="32" fill="currentColor" fill-opacity="0.45"/>
+            </g>
+            <text x="750" y="105" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">Organic only</text>
+            <text x="750" y="163" text-anchor="middle" font-size="9.5" fill="var(--text-primary)">Feed / Reel</text>
+            <text x="750" y="300" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text-primary)">Competitor tab</text>
+            <text x="750" y="320" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">Limited, post-level</text>
+            <text x="750" y="335" text-anchor="middle" font-size="11" fill="var(--text-tertiary)">(organic, Lifetime) data</text>
+          </svg>`
+        },
+        {
+          type: 'callout',
+          items: [
+            { type: 'info', title: 'A concrete example', text: `Say two posts go live on June 30th. Pull a Reporting Period report on July 15th scoped to June, and it might show <strong>300 impressions</strong> \u2014 only what happened inside that date window. Pull a Lifetime report on the same posts the same day, and it might show <strong>500 impressions</strong> \u2014 because it includes the 200 additional views those posts picked up after June ended. Neither number is wrong; they\u2019re counting different things.` }
+          ]
+        },
+        {
+          type: 'callout',
+          items: [
+            { type: 'success', title: 'Engagement Rate is adjustable, not fixed', text: `ER is a derived formula, not a raw metric \u2014 its inputs (followers, views, or reach as the denominator) can be adjusted on request, so don\u2019t assume one client\u2019s ER definition automatically matches another\u2019s. For consistent month-over-month comparisons, pull Lifetime reports on the same date each month \u2014 older posts keep accumulating engagement, so the exact date you pull on affects the number.` }
+          ]
+        },
         {
           type: 'accordion', label: 'The distinction that explains 80% of tickets',
           items: [
@@ -405,27 +466,29 @@
             { q: 'Which one should I use for a campaign review with a strict start/end date?', a: `Reporting Period. It\u2019s the only one of the two that strictly respects your date boundaries.` },
             { q: 'Which one should I use to compare which post performed best overall?', a: `Lifetime. It captures a post\u2019s full engagement history regardless of when those interactions actually happened.` },
             { q: 'Why do my post metrics keep changing every time I pull the report?', a: `Because people keep engaging with older content. Lifetime numbers for a post will keep rising for as long as it keeps getting likes, comments or views \u2014 pull reports on the same date each month for consistent month-over-month comparisons.` },
-            { q: 'Is there a daily breakdown available for post performance?', a: `Only within Reporting Period (profile-level) data. Lifetime reports show cumulative, grand-total numbers by design and don\u2019t break down day by day.` }
+            { q: 'Is there a daily breakdown available for post performance?', a: `Only within Reporting Period (profile-level) data. Lifetime reports show cumulative, grand-total numbers by design and don\u2019t break down day by day.` },
+            { q: 'What do "post-level" and "profile-level" actually mean, in plain terms?', a: `<strong>Post-level:</strong> analytics linked directly to one piece of content, tracking its cumulative engagement over its entire lifespan (this is Lifetime data). <strong>Profile-level</strong> (or page-level): analytics aggregated for the whole account over a strictly defined date range \u2014 total reach, impressions or engagement across a specific month, for example (this is Reporting Period data).` }
           ]
         },
         { type: 'heading', text: 'A real example, from an actual Schbang export' },
         {
           type: 'callout',
           items: [
-            { type: 'warning', title: 'Same account, same month, two different content totals', text: `A real June content export for this account contains two summary sheets: <em>"Content Summary \u2014 Post + Reels + Collab"</em> and <em>"Content Summary \u2014 Post + Reel."</em> They report different totals for the same period, because one includes Collaboration posts and the other doesn\u2019t. If a client points at two numbers from the same file and asks why they don\u2019t match, check which content types each summary actually includes before assuming something\u2019s broken.` }
+            { type: 'warning', title: 'Same account, same month, two different content totals', text: `A real June content export for this account contains two summary sheets: <em>"Content Summary \u2014 Post + Reels + Our Collab + Other Collab"</em> and <em>"Content Summary \u2014 Post + Reel + Our Collab."</em> They report different totals for the same period, because one includes both kinds of Collaboration posts and the other only counts our own collab posts. If a client points at two numbers from the same file and asks why they don\u2019t match, check which content types each summary actually includes before assuming something\u2019s broken.` }
           ]
         },
         { type: 'heading', text: 'Why Meta and Creatosaurus never match exactly' },
         {
           type: 'accordion', label: 'Common mismatch causes',
           items: [
-            { q: 'Organic vs Boosted vs Ads', a: `Meta\u2019s native dashboard sometimes blends organic and paid activity by default; Creatosaurus\u2019s Overview tab lets you see organic + boosted combined, while Competitor Pro is organic-only. If a client compares an organic-only Competitor Pro number against their own blended Overview number, they\u2019ll never match \u2014 confirm which split each side is looking at first.` },
+            { q: 'In general, how does Creatosaurus data compare with Meta?', a: `Overall, Creatosaurus numbers match directly with the Meta dashboard \u2014 we\u2019ve previously matched every data point head-on, one by one, across all metrics, to confirm the numbers line up.` },
+            { q: 'Organic vs Boosted vs Ads', a: `Meta\u2019s native dashboard sometimes blends organic and paid activity by default in some places, and shows a breakdown in others. Creatosaurus\u2019s Account tab lets you see organic + boosted combined, and also see the breakdown \u2014 both are available. Confirm which split each side is actually looking at before comparing numbers directly.` },
             { q: 'Reach vs Impressions', a: `Reach counts unique accounts that saw a post; impressions (or "views") count every time it was shown, including repeat views by the same account. A post can have far more views than reach \u2014 that\u2019s expected, not an error.` },
             { q: 'Missing posts', a: `Usually one of: the post was published before the account was connected (historical import gaps), the post was deleted after publishing but before the sync ran, or it\u2019s a content type (e.g. a Story) that a specific report tab doesn\u2019t track \u2014 check the "What\u2019s included" row for that tab first.` },
-            { q: 'Delayed sync', a: `Meta\u2019s own API doesn\u2019t deliver data instantly \u2014 same-day numbers can be incomplete for several hours after a post goes live. If a client is checking a post from this morning, tell them to expect the number to still be settling.` },
-            { q: 'Timezone differences', a: `Meta reports some metrics in UTC by default; if a report boundary looks off by a few hours right at midnight on the start or end date, timezone handling is the first thing to check, not a data bug.` },
-            { q: 'Deleted posts', a: `A deleted post disappears from Lifetime, Content-level reporting going forward, but any Reporting Period totals that already counted its engagement while it was live are not retroactively changed \u2014 which is why a monthly Overview total can look "too high" for the posts currently visible on the profile.` },
-            { q: 'Historical imports', a: `Historical data pulled in after an account connects can take time to fully populate, and won\u2019t retroactively include activity from before the account existed on the platform at all \u2014 don\u2019t expect Year 1 numbers for an account that launched last quarter.` }
+            { q: 'Delayed sync', a: `Meta\u2019s own API doesn\u2019t deliver data instantly \u2014 there\u2019s generally a 1\u20132 day delay from Meta\u2019s side (2 days is typical), and same-day numbers can be incomplete for several hours after a post goes live. If a client is checking a post from this morning, tell them to expect the number to still be settling.` },
+            { q: 'Timezone differences', a: `Meta reports some metrics in UTC / PST / PDT by default; if a report boundary looks off by a few hours right at midnight on the start or end date, timezone handling is the first thing to check, not a data bug.` },
+            { q: 'Deleted posts', a: `A deleted post disappears from Lifetime, Content-level reporting going forward, but any Reporting Period totals that already counted its engagement while it was live are not retroactively changed \u2014 which is why a monthly Account-tab total can look "too high" for the posts currently visible on the profile.` },
+            { q: 'Historical imports', a: `Historical data pulled in after an account connects can take about 2 days to fully sync and populate, and won\u2019t retroactively include activity from before the account existed on the platform at all \u2014 don\u2019t expect Year 1 numbers for an account that launched last quarter.` }
           ]
         },
         { type: 'heading', text: 'How to explain a discrepancy to a client in 3 lines' },
@@ -542,14 +605,13 @@
           items: [
             { q: 'What is Creatosaurus?', a: 'An integrated social analytics platform handling reporting, competitor tracking, audience insights and publishing in one system.' },
             { q: 'Is Creatosaurus a Schbang product?', a: 'No \u2014 it\u2019s a third-party platform Schbang uses. Schbang provides the strategy and client relationship on top of it.' },
-            { q: 'Does every client need to be on Creatosaurus?', a: 'Yes \u2014 it\u2019s required internally for NSM and CSAT tracking across all accounts.' },
+            { q: 'Does every client need to be on Creatosaurus?', a: 'Yes \u2014 it\u2019s required internally for NSM and CSAT tracking across all accounts, and it also powers monthly client reporting and gives the internal Schbang team access to analytics.' },
             { q: 'What platforms does it connect to?', a: 'Meta (Facebook/Instagram), LinkedIn, Google, X, Pinterest and YouTube, via each platform\u2019s official developer connection.' },
-            { q: 'How far back can I pull historical data?', a: 'Up to 2 years \u2014 well beyond most native platform dashboards.' },
+            { q: 'How far back can I pull historical data?', a: 'Up to 2 years \u2014 well beyond most native platform dashboards. Can go beyond 2 years on custom request.' },
             { q: 'Can I export a report as PDF?', a: 'Yes \u2014 PDF, Excel and PPT are all supported.' },
             { q: 'Does it replace Meta Business Suite?', a: 'No \u2014 it sits on the same Meta data and adds competitor tracking, longer history and unified reporting Meta doesn\u2019t offer natively.' },
             { q: 'Can it track competitors who aren\u2019t Schbang clients?', a: 'Yes \u2014 competitor tracking works on any public account added to a report, client or not.' },
-            { q: 'What is "Competitor Pro"?', a: 'Creatosaurus\u2019s own proprietary organic-only, content-level competitor tracking \u2014 deeper than the standard Meta-provided Competitor tab.' },
-            { q: 'Does Creatosaurus post content automatically?', a: 'It can publish on Schbang\u2019s behalf within the agreed scope, using the same Partner Access permissions used for reporting.' },
+            { q: 'Does Creatosaurus post content automatically?', a: 'No, it doesn\u2019t post automatically. It can publish on Schbang\u2019s behalf within the agreed scope, permission and approval, using the same Partner Access permissions used for reporting.' },
             { q: 'Is there a cost to the client for using Creatosaurus?', a: '<em>TODO \u2014 confirm the commercial/billing model with Ops before answering a client directly.</em>' },
             { q: 'Can a client log into Creatosaurus themselves?', a: '<em>TODO \u2014 confirm whether client-facing logins are offered with Ops.</em>' },
             { q: 'What does NSM stand for and why does it matter?', a: 'Schbang\u2019s internal account-tracking framework \u2014 Creatosaurus is the data source feeding it.' },
@@ -582,7 +644,7 @@
         {
           type: 'accordion', label: 'Metrics & numbers',
           items: [
-            { q: 'Why don\u2019t my Overview numbers match Meta\u2019s own dashboard?', a: 'Different tabs measure different scopes \u2014 see Data Discrepancies for the specific cause.' },
+            { q: 'Why don\u2019t my Account numbers match Meta\u2019s own dashboard?', a: 'Different tabs measure different scopes \u2014 see Data Discrepancies for the specific cause.' },
             { q: 'What\u2019s the difference between Reach and Views/Impressions?', a: 'Reach counts unique accounts reached; Views/Impressions count every time content was shown, including repeats.' },
             { q: 'Why did a post\u2019s likes go up after the reporting period closed?', a: 'Lifetime data keeps counting engagement after your date range ends; Reporting Period data doesn\u2019t.' },
             { q: 'Which report should I use for a strict campaign date range?', a: 'Reporting Period (profile-level) data.' },
@@ -592,9 +654,9 @@
             { q: 'Why does a deleted post still show in a monthly total?', a: 'Reporting Period totals already counted its engagement while it was live; deleting it later doesn\u2019t retroactively remove that.' },
             { q: 'Why is a competitor\u2019s Engagement Rate absurdly high one month?', a: 'Usually one viral post skewing the average \u2014 check their Best Performing Posts list.' },
             { q: 'How many competitors can be tracked at once?', a: 'Depends on what\u2019s configured for that specific report \u2014 confirm with Ops if a client expects more.' },
-            { q: 'Does the Content tab include boosted posts?', a: 'Yes \u2014 organic and boosted combined; Competitor Pro is the organic-only exception.' },
+            { q: 'Does the Content tab include boosted posts?', a: 'Yes \u2014 organic and boosted combined.' },
             { q: 'Why does the same account show two different "content" totals in one export?', a: 'Different summary sheets scope different content types (e.g. with vs without Collaboration posts) \u2014 check which types each includes.' },
-            { q: 'Does timezone explain a boundary-date mismatch?', a: 'Yes \u2014 Meta reports some metrics in UTC by default, which can shift numbers right at midnight on a start/end date.' },
+            { q: 'Does timezone explain a boundary-date mismatch?', a: 'Yes \u2014 Meta reports some metrics in UTC / PST / PDT by default, which can shift numbers right at midnight on a start/end date.' },
             { q: 'Why hasn\u2019t today\u2019s post data settled yet?', a: 'Meta\u2019s API has a same-day sync delay \u2014 numbers can take several hours to stabilize.' },
             { q: 'Can historical data include activity from before an account existed?', a: 'No \u2014 historical imports can\u2019t create data that never existed.' }
           ]
@@ -827,6 +889,16 @@
       </div>`;
   };
 
+  const buildDiagram = (html, label, caption) => {
+    if (!html) return '';
+    return `
+      <div class="doc-block">
+        ${label ? `<div class="doc-block__label">${label}</div>` : ''}
+        <div class="diagram-wrap">${html}</div>
+        ${caption ? `<p class="diagram-caption">${caption}</p>` : ''}
+      </div>`;
+  };
+
   const buildBlock = (block, sectionId, idx) => {
     switch (block.type) {
       case 'callout':
@@ -845,6 +917,8 @@
         return buildStats(block.items);
       case 'badges':
         return buildBadges(block.items);
+      case 'diagram':
+        return buildDiagram(block.html, block.label, block.caption);
       case 'heading':
         return buildSubheading(block.text);
       default:
